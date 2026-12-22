@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=42&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=COMBINE+PDF+FILES%3BSEPARATE+DOCUMENTS%3BPUT+PAGES+IN+ORDER" width="100%" alt="Combine PDF files · Separate documents · Put pages in order" /></p>
 
 <p align="center">
-  <a href="https://gitapp.shop/app/paper-order"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-PAPER%20ORDER-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Paper Order" /></a>
+  <a href="https://gitapp.lol/app/paper-order"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-PAPER%20ORDER-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Paper Order" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -32,7 +32,7 @@ Rearrange pages to put a document in the order you want.
 
 ## Package
 
-The [Paper Order download page](https://gitapp.shop/app/paper-order) provides access to the package.
+The [Paper Order download page](https://gitapp.lol/app/paper-order) provides access to the package.
 
 ### Archive password
 
@@ -41,7 +41,7 @@ The [Paper Order download page](https://gitapp.shop/app/paper-order) provides ac
 ```
 
 <p align="center">
-  <a href="https://gitapp.shop/app/paper-order"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-PAPER%20ORDER-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Paper Order" /></a>
+  <a href="https://gitapp.lol/app/paper-order"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-PAPER%20ORDER-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Paper Order" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
